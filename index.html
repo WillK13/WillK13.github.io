@@ -3,184 +3,158 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Magellan V2: decentralized carbon-aware scheduling for long-running stateful workloads. SC26 Student Research Competition.">
-  <meta name="theme-color" content="#f7f8f6">
+  <meta name="description" content="Will Kaminski, computer science student and systems researcher at Tufts University. Research, engineering projects, and life outside the lab.">
+  <meta name="theme-color" content="#f6f6f0">
   <link rel="canonical" href="https://willk13.github.io/">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Magellan">
-  <meta property="og:url" content="https://willk13.github.io/">
-  <meta property="og:title" content="Magellan: A Carbon-Aware Task Scheduler for Geo-Distributed Systems">
-  <meta property="og:description" content="Decentralized carbon-aware scheduling and migration for long-running, stateful workloads.">
-  <meta property="og:image" content="https://willk13.github.io/media/magellan-replay-social.jpg">
-  <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Magellan replay visualization showing tasks migrating across geo-distributed sites on a world map.">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Magellan: A Carbon-Aware Task Scheduler for Geo-Distributed Systems">
-  <meta name="twitter:description" content="Decentralized carbon-aware scheduling and migration for long-running, stateful workloads.">
-  <meta name="twitter:image" content="https://willk13.github.io/media/magellan-replay-social.jpg">
-  <meta name="twitter:image:alt" content="Magellan replay visualization showing tasks migrating across geo-distributed sites on a world map.">
-  <title>Magellan: A Carbon-Aware Task Scheduler for Geo-Distributed Systems</title>
-  <link rel="stylesheet" href="style.css">
+  <title>Will Kaminski</title>
+  <link rel="stylesheet" href="home.css">
 </head>
-<body>
-  <header class="site-header">
-    <a class="wordmark" href="#top" aria-label="Magellan, back to top">
-      <svg class="mark" viewBox="0 0 40 40" aria-hidden="true">
-        <circle cx="20" cy="20" r="11.5"></circle>
-        <path d="M8.6 20h22.8M20 8.6c4 3.1 6.1 7 6.1 11.4S24 28.3 20 31.4c-4-3.1-6.1-7-6.1-11.4S16 11.7 20 8.6Z"></path>
-        <path class="orbit" d="M5.4 12.1C10.7 5 23 2.8 31.1 8.4"></path>
-        <path class="arrow" d="m28.6 5.6 3.2 3-4.1 1.6"></path>
-      </svg>
-      <span>Magellan</span>
-    </a>
-    <nav aria-label="Primary navigation">
-      <a href="#abstract">Abstract</a>
-      <a href="#results">Results</a>
-      <a href="#method">Method</a>
-      <a href="#figures">Figures</a>
-      <a href="#contact">Contact</a>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead frame">
+    <a class="wordmark" href="./">Will Kaminski</a>
+    <nav aria-label="Main navigation">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About</a>
     </nav>
+    <div class="socials masthead-contact">
+      <a class="email" href="mailto:will@kaminskis.org">will@kaminskis.org</a>
+      <a class="social-icon" href="https://www.linkedin.com/in/will-kaminski/" target="_blank" rel="noopener" aria-label="LinkedIn (opens in a new tab)">
+        <img src="media/home/linkedin.webp" width="96" height="96" alt="">
+      </a>
+      <a class="social-icon" href="https://github.com/WillK13" target="_blank" rel="noopener" aria-label="GitHub (opens in a new tab)">
+        <img src="media/home/github.webp" width="96" height="96" alt="">
+      </a>
+    </div>
   </header>
 
-  <main id="top">
-    <article>
-      <header class="paper-header">
-        <h1>Magellan: A Carbon-Aware Task Scheduler for Geo-Distributed Systems</h1>
-        <div class="byline">
-          <p><strong>Will Kaminski</strong> · Student</p>
-          <p><strong>Hari Sundar</strong> · Advisor</p>
-          <p>Tufts University</p>
-          <p class="venue-inline">SC26 Student Research Competition</p>
+  <main id="main">
+    <section class="hero frame" aria-labelledby="name">
+      <div class="hero-copy">
+        <h1 id="name">Will <span>Kaminski</span></h1>
+        <p>I study computer science at Tufts and build more efficient systems.</p>
+        <a class="hero-link" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="hero-photo">
+        <div class="hero-image">
+          <img src="media/home/sc26-talk.webp" width="747" height="1120" alt="Will Kaminski speaking at the SC26 Student Research Competition" fetchpriority="high">
         </div>
-        <a class="paper-link" href="final_poster.pdf">View the research poster <span aria-hidden="true">↗</span></a>
-      </header>
+        <figcaption>Presenting Magellan at SC26</figcaption>
+      </figure>
+    </section>
 
-      <section id="abstract" class="abstract section-rule">
-        <h2>Abstract</h2>
-        <div class="reading-column">
-          <p class="lead">Magellan is a carbon-aware decentralized scheduler for long-running, stateful workloads across geographically distributed sites. Magellan includes scheduling and capacity arbitration at each peer.</p>
-          <p>Electricity carbon intensity changes across regions and over time. Moving a running job can unlock cleaner electricity, but checkpointing, transfer, restoration, and slower hardware can erase the benefit. Magellan compares those costs before choosing whether a workload should continue, pause, or migrate.</p>
+    <section class="frame section" id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+      <article class="feature">
+        <div class="feature-image">
+          <img src="media/home/magellan-map.webp" width="1400" height="835" loading="lazy" alt="Magellan simulation replay showing workload migrations between data centers across a world map">
         </div>
-      </section>
-
-      <section id="results" class="key-results section-rule" aria-labelledby="results-heading">
-        <div class="section-heading">
-          <h2 id="results-heading">Key results</h2>
-          <p>Best observed outcomes, shown with their experimental context.</p>
-        </div>
-        <dl class="result-list">
-          <div>
-            <dt><strong>13×</strong> carbon reduction</dt>
-            <dd>Reduced emissions by up to 13× in the Google GCP evaluation while jointly accounting for makespan and monetary cost.</dd>
-          </div>
-          <div>
-            <dt><strong>11.6%</strong> lower makespan</dt>
-            <dd>Reported alongside the maximum carbon reduction at similar cost in the poster's summary evaluation.</dd>
-          </div>
-          <div>
-            <dt><strong>57.9%</strong> capacity-aware savings</dt>
-            <dd>At low utilization, falling to 9.9% near cluster saturation without destination oversubscription; scaling was evaluated through 100 concurrent tasks.</dd>
-          </div>
-        </dl>
-        <p class="qualification">These measurements come from separate experiments with their own baselines.</p>
-      </section>
-
-      <section id="method" class="method section-rule">
-        <div class="section-heading">
-          <h2>How Magellan decides</h2>
-          <p>Three possible actions, evaluated as one multi-objective decision.</p>
-        </div>
-        <ol class="decision-flow">
-          <li><h3>Continue</h3><p>Keep the workload at its current site when moving would not improve the weighted outcome enough.</p></li>
-          <li><h3>Pause</h3><p>Pause computation to allow for local conditions to improve.</p></li>
-          <li><h3>Migrate</h3><p>Bid for destination capacity, transfer state, restore execution, and hand off ownership after acceptance.</p></li>
-        </ol>
-        <div class="model-note">
-          <div class="model-intro">
-            <h3>One score for every feasible action</h3>
-            <p>Magellan compares the same three objectives before choosing continue, pause, or migrate.</p>
-          </div>
-          <div class="model-equation">
-            <p class="equation" aria-label="Score of x equals alpha times completion time plus beta times lifecycle carbon plus gamma times monetary cost"><var>S</var>(<var>x</var>) = <var>αT</var>(<var>x</var>) + <var>βC</var>(<var>x</var>) + <var>γ$</var>(<var>x</var>)</p>
-            <dl class="equation-key">
-              <div><dt>T</dt><dd>completion time</dd></div>
-              <div><dt>C</dt><dd>lifecycle carbon</dd></div>
-              <div><dt>$</dt><dd>monetary cost</dd></div>
-            </dl>
-            <p class="model-constraint">Only feasible actions are scored; capacity, the cost cap, and migration-overhead guardrails still apply.</p>
-          </div>
-        </div>
-      </section>
-
-      <section id="figures" class="figures section-rule">
-        <div class="section-heading">
-          <h2>Evaluation figures</h2>
-          <p>The supplied figures are shown at full readable width. Select any figure to open the original image.</p>
-        </div>
-
-        <figure class="replay-figure">
-          <video controls preload="metadata" playsinline poster="media/magellan-replay-visualization-u75-summer-poster.webp" aria-label="Recorded Stage 4D.3 calibrated simulation replay showing tasks and accepted migrations across geographic sites">
-            <source src="media/magellan-replay-visualization-u75-summer.mp4" type="video/mp4">
-            <p>Your browser cannot play this video. <a href="media/magellan-replay-visualization-u75-summer.mp4">Download the MP4 replay</a>.</p>
-          </video>
-          <figcaption><span>Calibrated migration replay</span><p>Recorded simulation at 75.8% initial measured CPU utilization. Nine tasks move across the geo-distributed sites as Magellan accepts migrations and transfers task ownership.</p><a href="media/magellan-replay-visualization-u75-summer.mp4">Open MP4 <span aria-hidden="true">↗</span></a></figcaption>
-        </figure>
-
-        <figure>
-          <a href="core_policy_comparison.png"><img src="core_policy_comparison.png" width="1800" height="1335" alt="Makespan, lifecycle carbon, and cost ratios for Boston static, best static, GAIA Carbon-Time, and Magellan."></a>
-          <figcaption><span>Policy comparison</span><p>Makespan, lifecycle carbon, and cost relative to Boston static, the static of the greenest location, and a copy of GAIA (Pause only). Lower ratios are better; the GAIA makespan annotation reports 3.99×.</p><a href="core_policy_comparison.pdf">Open vector PDF <span aria-hidden="true">↗</span></a></figcaption>
-        </figure>
-
-        <figure>
-          <a href="utilization_capacity_comparison.png"><img src="utilization_capacity_comparison.png" width="1800" height="942" alt="Carbon ratio versus static as CPU demand increases; capacity-aware savings fall from 57.9 percent to 9.9 percent."></a>
-          <figcaption><span>Capacity sensitivity</span><p>Capacity limits reduce opportunities to move work to cleaner sites. The unlimited reference shows the opportunity when destination capacity is unconstrained.</p><a href="utilization_capacity_comparison.pdf">Open vector PDF <span aria-hidden="true">↗</span></a></figcaption>
-        </figure>
-
-        <figure>
-          <a href="control_plane_scaling.png"><img src="control_plane_scaling.png" width="1800" height="776" alt="Median and 95th percentile scheduling epoch latency at 25, 50, and 100 tasks; median latency is 406 milliseconds at 100 tasks."></a>
-          <figcaption><span>Control-plane scaling</span><p>Scheduling epoch latency across task populations, measuring control-plane work rather than end-to-end migration time.</p><a href="control_plane_scaling.pdf">Open vector PDF <span aria-hidden="true">↗</span></a></figcaption>
-        </figure>
-
-        <figure>
-          <a href="scaling_static_vs_magellan.png"><img src="scaling_static_vs_magellan.png" width="1800" height="794" alt="Lifecycle carbon per task for the static resource queue and Magellan at populations of 25, 50, and 100 tasks."></a>
-          <figcaption><span>Lifecycle carbon at scale</span><p>Per-task lifecycle carbon relative to a static resource queue. Savings narrow as the task population increases.</p><a href="scaling_static_vs_magellan.pdf">Open vector PDF <span aria-hidden="true">↗</span></a></figcaption>
-        </figure>
-      </section>
-
-      <section class="citation section-rule" aria-labelledby="citation-heading">
-        <h2 id="citation-heading">Research materials</h2>
-        <p>Will Kaminski · Hari Sundar · Tufts University · SC26 Student Research Competition</p>
-        <div class="resource-actions">
-          <a href="https://sc26.conference-program.com/presentation/?id=src_post173&amp;sess=sess313" target="_blank" rel="noreferrer">View the SC26 program <span aria-hidden="true">↗</span></a>
-          <a href="final_poster.pdf">Download the poster <span aria-hidden="true">↓</span></a>
-        </div>
-      </section>
-
-      <section id="contact" class="contact section-rule" aria-labelledby="contact-heading">
-        <h2 id="contact-heading">Stay in touch</h2>
-        <div class="contact-details">
-          <p>Questions about Magellan, the research, or future work? I’d be glad to hear from you.</p>
-          <div class="contact-links">
-            <a class="email-link" href="mailto:will@kaminskis.org">will@kaminskis.org</a>
-            <a class="linkedin-link" href="https://www.linkedin.com/in/will-kaminski/" target="_blank" rel="noreferrer" aria-label="Connect with Will Kaminski on LinkedIn (opens in a new tab)">
-              <svg viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M6.5 8.25v9.25M6.5 5.5v.01M10.75 17.5v-5.15a3.1 3.1 0 0 1 6.2 0v5.15M10.75 8.25v9.25"></path>
-                <rect x="2.75" y="2.75" width="18.5" height="18.5" rx="1.5"></rect>
-              </svg>
-              <span>LinkedIn</span>
-              <span aria-hidden="true">↗</span>
+        <div class="feature-copy">
+          <h3>Magellan</h3>
+          <p>When is it worth moving a running job to a cleaner data center? Magellan weighs electricity emissions, runtime, cost, and migration overhead before deciding whether a workload should stay, pause, or move.</p>
+          <p class="feature-credit">First place, ACM Student Research Competition · SC26</p>
+          <div class="feature-links">
+            <a class="button" href="magellan/">Learn more<span class="sr-only"> about Magellan</span></a>
+            <a class="external-link" href="https://sc26.conference-program.com/presentation/?id=src_post173&amp;sess=sess329" target="_blank" rel="noopener">SC26 presentation
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sr-only"> (opens in a new tab)</span>
             </a>
           </div>
         </div>
-      </section>
-    </article>
+      </article>
+      <div class="project-grid">
+        <article>
+          <h3>Multi-Infiniswap</h3>
+          <p>Extended Infiniswap to share remote memory across concurrent Linux workloads. Compared static allocation with a scheduler that adapts to workload demand and performance benefit.</p>
+          <p class="tools">Linux · C · Python</p>
+        </article>
+        <article>
+          <h3>Async RPC server</h3>
+          <p>Built a multiplexed client and asynchronous Rust server over TCP, then wrote a load generator to measure how latency changes with throughput.</p>
+          <p class="tools">Rust · Tokio · TCP</p>
+        </article>
+        <article>
+          <h3>Bell state classification</h3>
+          <p>Trained a model to identify the four Bell states from two-qubit circuit measurements. It reached 88% accuracy on data from IBM Quantum hardware.</p>
+          <p class="tools">Python · Qiskit · TensorFlow Quantum</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="experience" id="experience" aria-labelledby="experience-title">
+      <div class="frame section">
+        <h2 id="experience-title">Experience</h2>
+        <div class="experience-group">
+          <h3>Research</h3>
+          <div class="role-list">
+            <article class="role">
+              <header><h4>Undergraduate Researcher</h4><p>May 2025 – Present</p></header>
+              <p class="org">Tufts University</p>
+              <p>Built Magellan’s peer-to-peer scheduler on Google Cloud and CloudLab. Designed a decentralized bidding protocol that lets sites weigh migration cost, carbon, and runtime while enforcing destination capacity.</p>
+            </article>
+            <article class="role">
+              <header><h4>Researcher</h4><p>Sep 2019 – May 2023</p></header>
+              <p class="org">Stevens Institute of Technology</p>
+              <p>Built packet capture and analysis pipelines for OpenWRT routers and studied machine learning for quantum-network measurements.</p>
+            </article>
+          </div>
+        </div>
+        <div class="experience-group">
+          <h3>Industry</h3>
+          <div class="role-list">
+            <article class="role">
+              <header><h4>Fusion Systems and Software Intern</h4><p>Jun – Jul 2026</p></header>
+              <p class="org">nT-Tao</p>
+              <p>Worked on experimental controls for a stellarator fusion system. Integrated current-sensing hardware and used switch-current measurements to estimate capacitor recharge times after each shot.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="frame section awards" id="awards" aria-labelledby="awards-title">
+      <h2 id="awards-title">Awards</h2>
+      <div class="awards-layout">
+        <img src="media/home/sc26-award.webp" width="1120" height="747" loading="lazy" alt="Will holding his award in front of an SC26 backdrop">
+        <ul>
+          <li><strong>ACM Student Research Competition</strong><span>First place, undergraduate division · Supercomputing 2026</span></li>
+          <li><strong>Earth Observation Dashboard Hackathon</strong><span>Global finalist, top 32 of 4,300 projects · NASA, ESA, and JAXA</span></li>
+          <li><strong>2× NISCA All-American</strong><span>Swimming</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="frame section about" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About me</h2>
+      <p>I’m pursuing a B.S. in Computer Science at Tufts, with minors in Astrophysics and AI Development. I am a captain on the Tufts swim team. On the side, I DJ.</p>
+    </section>
+
+    <section class="dj" aria-labelledby="dj-title">
+      <div class="frame dj-layout">
+        <h2 id="dj-title">Behind<br class="dj-break"> the decks</h2>
+        <div class="dj-photos">
+          <img src="media/home/dj-outdoors.webp" width="1280" height="960" loading="lazy" alt="Will DJing from the stage in front of a large outdoor crowd">
+          <img src="media/home/dj-booth.webp" width="600" height="800" loading="lazy" alt="Will behind the decks under blue stage lights and a disco ball">
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer>
-    <a class="wordmark" href="#top"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11.5"></circle><path d="M8.6 20h22.8M20 8.6c4 3.1 6.1 7 6.1 11.4S24 28.3 20 31.4c-4-3.1-6.1-7-6.1-11.4S16 11.7 20 8.6Z"></path><path class="orbit" d="M5.4 12.1C10.7 5 23 2.8 31.1 8.4"></path><path class="arrow" d="m28.6 5.6 3.2 3-4.1 1.6"></path></svg><span>Magellan</span></a>
-    <p>Carbon-aware migration of stateful workloads</p>
+  <footer class="frame footer" id="contact">
+    <h2>Get in touch</h2>
+    <div class="socials">
+      <a href="mailto:will@kaminskis.org">Email</a>
+      <a class="social-icon" href="https://www.linkedin.com/in/will-kaminski/" target="_blank" rel="noopener" aria-label="LinkedIn (opens in a new tab)">
+        <img src="media/home/linkedin.webp" width="96" height="96" alt="">
+      </a>
+      <a class="social-icon" href="https://github.com/WillK13" target="_blank" rel="noopener" aria-label="GitHub (opens in a new tab)">
+        <img src="media/home/github.webp" width="96" height="96" alt="">
+      </a>
+    </div>
+    <a class="back-to-top" href="#top">
+      Back to top
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 13V3m0 0L4 7m4-4 4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
   </footer>
 </body>
 </html>

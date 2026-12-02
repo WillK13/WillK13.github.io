@@ -11,6 +11,42 @@
         ],
         "createdAt": "2026-11-01T18:49:09.656Z",
         "reason": "assistant verified: desktop and mobile captures show 64px or more section top inset and substantial bordered-cell padding; this is a static-analysis false positive"
+      },
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "home.css"
+        ],
+        "createdAt": "2026-12-02T20:55:42.887Z",
+        "reason": "Assistant review: body::before at the viewport top is a scroll-driven reading progress indicator, not a card border."
+      },
+      {
+        "rule": "design-system-font",
+        "value": "arial",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-02T21:11:48.563Z",
+        "reason": "Assistant review: Arial is the established personal homepage typeface; DESIGN.md documents the separate Magellan research page."
+      },
+      {
+        "rule": "overused-font",
+        "value": "arial",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-02T21:12:00.917Z",
+        "reason": "Assistant review: Arial is the established editorial homepage typeface, deliberately kept through the approved visual refinement."
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-02T21:12:00.932Z",
+        "reason": "Assistant review: The established homepage paper tone #f6f6f0 is a deliberate neutral paired with evergreen and lime across the approved editorial layout."
       }
     ]
   }
