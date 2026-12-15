@@ -16,6 +16,7 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Will Kaminski presenting Magellan at SC26">
   <title>Will Kaminski</title>
+  <link rel="stylesheet" href="theme.css">
   <link rel="stylesheet" href="home.css">
 </head>
 <body id="top">
@@ -71,19 +72,22 @@
           </div>
         </div>
       </article>
+      <h3 class="other-title">Other projects</h3>
       <div class="project-grid">
         <article>
-          <h3>Multi-Infiniswap</h3>
+          <h4>Multi-Infiniswap</h4>
           <p>Extended Infiniswap to share remote memory across concurrent Linux workloads. Compared static allocation with a scheduler that adapts to workload demand and performance benefit.</p>
           <p class="tools">Linux · C · Python</p>
+          <a class="source" href="https://github.com/WillK13/Infiniswap_multi">View code<span class="sr-only"> for Multi-Infiniswap</span> <span aria-hidden="true">↗</span></a>
         </article>
         <article>
-          <h3>Async RPC server</h3>
+          <h4>Async RPC server</h4>
           <p>Built a multiplexed client and asynchronous Rust server over TCP, then wrote a load generator to measure how latency changes with throughput.</p>
           <p class="tools">Rust · Tokio · TCP</p>
+          <a class="source" href="https://github.com/WillK13/rpc-server">View code<span class="sr-only"> for Async RPC server</span> <span aria-hidden="true">↗</span></a>
         </article>
         <article>
-          <h3>Bell state classification</h3>
+          <h4>Bell state classification</h4>
           <p>Trained a model to identify the four Bell states from two-qubit circuit measurements. It reached 88% accuracy on data from IBM Quantum hardware.</p>
           <p class="tools">Python · Qiskit · TensorFlow Quantum</p>
         </article>
@@ -150,15 +154,17 @@
   </main>
 
   <footer class="frame footer" id="contact">
-    <h2>Get in touch</h2>
-    <div class="socials">
-      <a href="mailto:will@kaminskis.org">Email</a>
-      <a class="social-icon" href="https://www.linkedin.com/in/will-kaminski/" target="_blank" rel="noopener" aria-label="LinkedIn (opens in a new tab)">
-        <img src="media/home/linkedin.webp" width="96" height="96" alt="">
-      </a>
-      <a class="social-icon" href="https://github.com/WillK13" target="_blank" rel="noopener" aria-label="GitHub (opens in a new tab)">
-        <img src="media/home/github.webp" width="96" height="96" alt="">
-      </a>
+    <div class="contact-group">
+      <h2>Get in touch</h2>
+      <div class="socials">
+        <a href="mailto:will@kaminskis.org">Email</a>
+        <a class="social-icon" href="https://www.linkedin.com/in/will-kaminski/" target="_blank" rel="noopener" aria-label="LinkedIn (opens in a new tab)">
+          <img src="media/home/linkedin.webp" width="96" height="96" alt="">
+        </a>
+        <a class="social-icon" href="https://github.com/WillK13" target="_blank" rel="noopener" aria-label="GitHub (opens in a new tab)">
+          <img src="media/home/github.webp" width="96" height="96" alt="">
+        </a>
+      </div>
     </div>
     <a class="back-to-top" href="#top">
       Back to top

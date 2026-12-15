@@ -1,0 +1,51 @@
+:root {
+  color-scheme: light;
+  --paper: #f6f6f0;
+  --ink: #161b18;
+  --accent: #24543b;
+  --lime: #e6fa95;
+  --muted: color-mix(in srgb, var(--ink) 75%, var(--paper));
+  --rule: 1px solid color-mix(in srgb, var(--ink) 23%, var(--paper));
+
+  --display: clamp(2.5rem, 6.35vw, 5.75rem);
+  --heading: clamp(2rem, 3.8vw, 3.25rem);
+  --title: clamp(1.25rem, 2vw, 1.5rem);
+  --body: 1rem;
+  --label: 0.875rem;
+  --section: clamp(2.5rem, 5vw, 4rem);
+  --gap: 1.5rem;
+  --radius: 0.875rem;
+  --sans: Arial, Helvetica, sans-serif;
+}
+
+@supports (animation-timeline: scroll(root block)) {
+  @media (prefers-reduced-motion: no-preference) {
+    body::before {
+      content: "";
+      position: fixed;
+      z-index: 2;
+      inset: 0 0 auto;
+      height: 4px;
+      pointer-events: none;
+      background: linear-gradient(90deg, var(--accent) 70%, var(--lime));
+      transform-origin: left;
+      animation: reading-progress auto linear both;
+      animation-timeline: scroll(root block);
+    }
+
+    @keyframes reading-progress {
+      from { transform: scaleX(0); }
+      96% { transform: scaleX(1); opacity: 1; }
+      to { transform: scaleX(1); opacity: 0; }
+    }
+  }
+}
+
+/* Let the browser handle history, focus and scroll restoration. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+  ::view-transition-group(root) {
+    animation-duration: 200ms;
+    animation-timing-function: ease-out;
+  }
+}
